@@ -1,0 +1,107 @@
+{
+  "slug": "savoury-cheese-and-corn-oat-muffins",
+  "name": "Savoury Cheese and Corn Oat Muffins",
+  "servings": 12,
+  "prepTime": "45 minutes",
+  "cookTime": "22 minutes",
+  "category": "Lunch",
+  "description": "Hearty savoury muffins made with soaked oats, which keep them soft, moist and fresh for longer — great for work lunches. Soaking in sour cream gives the richest result, yoghurt a slightly lighter texture, and milk works if that's all you have. Add cooked bacon, diced ham, feta, spinach or chopped roasted pumpkin if you like.",
+  "origin": {
+    "type": "ai",
+    "by": "AI assistant",
+    "notes": "Generated with an AI assistant."
+  },
+  "ingredients": [
+    {
+      "item": "rolled oats",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "item": "sour cream, plain yoghurt or milk, for soaking the oats",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "item": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "grated cheese",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "item": "cooked onion",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "carrot, grated",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "corn kernels",
+      "amount": 0.75,
+      "unit": "cup"
+    },
+    {
+      "item": "plain flour",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "item": "baking powder",
+      "amount": 2,
+      "unit": "teaspoons"
+    },
+    {
+      "item": "baking soda (if using sour cream or yoghurt)",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "smoked paprika",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "garlic powder",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "black pepper, to taste",
+      "amount": 0.25,
+      "unit": "teaspoon"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Soak the oats in the sour cream, yoghurt or milk for at least 30 minutes, or overnight in the fridge.",
+      "type": "rest"
+    },
+    {
+      "instruction": "Heat oven to 180°C and line a 12-hole muffin tin.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Whisk the eggs, then stir in the soaked oats, cheese, onion, carrot and corn.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Add the flour, baking powder, baking soda, paprika, garlic powder and pepper, and stir until only just combined — keep at least 1 cup of plain flour so the muffins have enough structure to rise well.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Fill muffin cups about ¾ full.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Bake for 20-25 minutes until golden and a skewer comes out clean.",
+      "type": "bake"
+    }
+  ]
+}

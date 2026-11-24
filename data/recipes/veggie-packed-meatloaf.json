@@ -1,0 +1,122 @@
+{
+  "slug": "veggie-packed-meatloaf",
+  "name": "Veggie-Packed Meatloaf",
+  "servings": 8,
+  "prepTime": "30 minutes",
+  "cookTime": "55 minutes",
+  "category": "Dinner",
+  "description": "A meal-prep meatloaf with around 40-50% vegetables by volume — cheaper, lighter, and it stays moist for reheating. Spread thin in a large baking dish for even cooking and more browned edges. Serve with mashed potato and beans, cold in a sandwich, crumbled into pasta, with roasted pumpkin and broccoli, or over rice with gravy.",
+  "origin": {
+    "type": "ai",
+    "by": "AI assistant",
+    "notes": "Generated with an AI assistant."
+  },
+  "ingredients": [
+    {
+      "item": "beef mince (700-800 g)",
+      "amount": 750,
+      "unit": "grams"
+    },
+    {
+      "item": "large onion, finely diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "carrots, grated",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "celery stalks, finely diced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "small zucchini, grated and squeezed dry",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "red capsicum, diced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "item": "garlic, minced (3-4 cloves)",
+      "amount": 4,
+      "unit": "cloves"
+    },
+    {
+      "item": "rolled oats (1-1½ cups)",
+      "amount": 1.25,
+      "unit": "cups"
+    },
+    {
+      "item": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "Worcestershire sauce",
+      "amount": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "item": "Dijon mustard",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "smoked paprika",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "cumin",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "black pepper",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "salt",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "mushrooms, finely chopped (optional, 200-250 g — cooked down with the onion they boost savoury flavour, stretch the mince and keep the loaf moist)",
+      "amount": 225,
+      "unit": "grams"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Heat oven to 180°C.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Sauté the onion, carrot, celery, capsicum and garlic (and mushrooms, if using — cook until most of their moisture evaporates) in a little oil until softened. Let cool.",
+      "type": "cook"
+    },
+    {
+      "instruction": "Mix everything together gently and let rest for 10-15 minutes so the oats absorb some moisture.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Spread the mixture into a 23 × 33 cm (9 × 13 inch) baking dish.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Bake for 45-55 minutes until cooked through. (For a thicker traditional loaf, use a 23 × 13 cm loaf tin and bake 60-70 minutes.)",
+      "type": "bake"
+    },
+    {
+      "instruction": "Rest before slicing into about 8 servings.",
+      "type": "rest"
+    }
+  ]
+}

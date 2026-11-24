@@ -1,0 +1,108 @@
+{
+  "slug": "fluffy-banana-muffins",
+  "name": "Fluffy Banana Muffins",
+  "servings": 12,
+  "prepTime": "15 minutes",
+  "cookTime": "22 minutes",
+  "category": "Breakfast",
+  "description": "Very soft, fluffy banana muffins using baking powder for lift and baking soda reacting with the yoghurt's acidity for extra rise and tenderness. Mix gently, don't let the batter sit, and get them into the oven quickly for maximum fluffiness.",
+  "origin": {
+    "type": "ai",
+    "by": "AI assistant",
+    "notes": "Generated with an AI assistant."
+  },
+  "ingredients": [
+    {
+      "item": "large bananas, thawed and mashed (about 1 cup)",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "honey-flavoured yoghurt",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "item": "egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "oil or melted butter",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "item": "plain flour",
+      "amount": 1.5,
+      "unit": "cups"
+    },
+    {
+      "item": "almond meal",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "item": "baking powder",
+      "amount": 2,
+      "unit": "teaspoons"
+    },
+    {
+      "item": "baking soda",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "salt (optional)",
+      "amount": 0.25,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "cinnamon or mixed spice (optional)",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "vanilla (optional)",
+      "amount": 1,
+      "unit": "teaspoon"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Heat oven to 180°C (160°C fan). If your oven runs cool, start at 200°C for 5 minutes, then reduce to 180°C for the remaining bake.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Grease or line a 12-hole muffin tin.",
+      "type": "prep"
+    },
+    {
+      "instruction": "In one bowl, mash the bananas (thaw completely and drain off any excess liquid) and whisk in the yoghurt, egg and oil.",
+      "type": "mix"
+    },
+    {
+      "instruction": "In another bowl, combine the flour, almond meal, baking powder, baking soda and salt.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Add dry ingredients to wet and stir only until combined — a few lumps are fine, and not overmixing is the biggest factor for fluffiness.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Fill muffin cups about ¾ full.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Bake for 18-22 minutes until golden and a skewer comes out clean.",
+      "type": "bake"
+    },
+    {
+      "instruction": "Cool for 10 minutes before removing from the tin.",
+      "type": "rest"
+    }
+  ],
+  "related": [
+    "soft-banana-yoghurt-muffins"
+  ]
+}

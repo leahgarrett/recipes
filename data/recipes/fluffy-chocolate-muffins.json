@@ -1,0 +1,110 @@
+{
+  "slug": "fluffy-chocolate-muffins",
+  "name": "Fluffy Chocolate Muffins",
+  "servings": 12,
+  "prepTime": "15 minutes",
+  "cookTime": "22 minutes",
+  "category": "Dessert",
+  "description": "Soft, fluffy chocolate muffins made with berry yoghurt and coconut oil — the berry gives a subtle black forest vibe. For a double-chocolate version, stir in ½ cup dark chocolate chips, or fold in ½ cup frozen berries for chocolate-berry muffins. If your monkfruit sweetener is a 1:1 blend, ½ cup gives a moderately sweet muffin and ¾ cup is more dessert-like.",
+  "origin": {
+    "type": "ai",
+    "by": "AI assistant",
+    "notes": "Generated with an AI assistant."
+  },
+  "ingredients": [
+    {
+      "item": "plain flour",
+      "amount": 1.5,
+      "unit": "cups"
+    },
+    {
+      "item": "almond meal",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "item": "cocoa powder",
+      "amount": 0.33,
+      "unit": "cup"
+    },
+    {
+      "item": "baking powder",
+      "amount": 2,
+      "unit": "teaspoons"
+    },
+    {
+      "item": "baking soda",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "salt",
+      "amount": 0.25,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "monkfruit sweetener (½-¾ cup depending on the brand's sweetness)",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "item": "egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "berry-flavoured yoghurt",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "item": "melted coconut oil",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "item": "milk (or enough to make a thick but scoopable batter)",
+      "amount": 0.75,
+      "unit": "cup"
+    },
+    {
+      "item": "vanilla (optional)",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "instant coffee powder (optional — deepens the chocolate flavour without tasting like coffee)",
+      "amount": 1,
+      "unit": "teaspoon"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Preheat oven to 180°C (160°C fan). For a taller muffin top, bake at 200°C for the first 5 minutes, then reduce to 180°C.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Mix the flour, almond meal, cocoa, baking powder, baking soda, salt and monkfruit sweetener.",
+      "type": "mix"
+    },
+    {
+      "instruction": "In another bowl, whisk together the egg, yoghurt, coconut oil, milk and vanilla.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Fold the wet ingredients into the dry ingredients until just combined — don't overmix, and bake as soon as it's mixed.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Divide into a lined muffin tin, filling each about ¾ full.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Bake for 18-22 minutes.",
+      "type": "bake"
+    }
+  ],
+  "related": [
+    "fluffy-chocolate-yoghurt-muffins"
+  ]
+}

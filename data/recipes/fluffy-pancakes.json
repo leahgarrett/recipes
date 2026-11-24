@@ -1,0 +1,95 @@
+{
+  "slug": "fluffy-pancakes",
+  "name": "Fluffy Pancakes",
+  "servings": 4,
+  "prepTime": "10 minutes",
+  "cookTime": "30 minutes",
+  "category": "Breakfast",
+  "description": "Classic fluffy pancakes perfect for weekend breakfast",
+  "origin": {
+    "type": "own",
+    "by": "Leah",
+    "notes": "From my handwritten notes (pancakes.txt)."
+  },
+  "ingredients": [
+    {
+      "item": "self raising flour",
+      "amount": 2,
+      "unit": "cups"
+    },
+    {
+      "item": "milk",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "item": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "item": "brown sugar",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "item": "bicarbonate soda",
+      "amount": 0.25,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "baking powder",
+      "amount": 1.5,
+      "unit": "teaspoons"
+    },
+    {
+      "item": "melted butter",
+      "amount": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "item": "vanilla extract",
+      "amount": 1,
+      "unit": "teaspoon"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Add melted butter to the milk and mix well.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Beat eggs until fluffy and combine with the milk mixture.",
+      "type": "mix"
+    },
+    {
+      "instruction": "In a separate bowl, combine all dry ingredients (flour, salt, sugar, bicarbonate soda, baking powder).",
+      "type": "prep"
+    },
+    {
+      "instruction": "Add dry ingredients to wet ingredients. Don't over mix.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Let the batter sit for 30 minutes before cooking.",
+      "type": "rest"
+    },
+    {
+      "instruction": "Pour gently onto a heated pan, allowing the batter to be thick. Don't spread it out.",
+      "type": "cook"
+    },
+    {
+      "instruction": "Cook slowly over medium-low heat until bubbles form on the surface.",
+      "type": "cook"
+    },
+    {
+      "instruction": "Flip and cook until golden brown on both sides.",
+      "type": "cook"
+    }
+  ]
+}

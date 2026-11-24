@@ -1,0 +1,97 @@
+{
+  "slug": "fluffy-chocolate-yoghurt-muffins",
+  "name": "Fluffy Chocolate Yoghurt Muffins",
+  "servings": 12,
+  "prepTime": "15 minutes",
+  "cookTime": "22 minutes",
+  "category": "Dessert",
+  "description": "Light, fluffy chocolate muffins made with two eggs and no oil — the berry yoghurt keeps them soft and adds a subtle fruity note. Mix gently and bake straight away for the best rise. A mashed ripe banana makes them even moister.",
+  "origin": {
+    "type": "ai",
+    "by": "AI assistant",
+    "notes": "Generated with an AI assistant."
+  },
+  "ingredients": [
+    {
+      "item": "plain flour",
+      "amount": 1.5,
+      "unit": "cups"
+    },
+    {
+      "item": "almond meal",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "item": "cocoa powder",
+      "amount": 0.33,
+      "unit": "cup"
+    },
+    {
+      "item": "baking powder",
+      "amount": 2,
+      "unit": "teaspoons"
+    },
+    {
+      "item": "baking soda",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "salt",
+      "amount": 0.25,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "monkfruit sweetener (½-¾ cup depending on the brand)",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "item": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "item": "berry-flavoured yoghurt",
+      "amount": 0.75,
+      "unit": "cup"
+    },
+    {
+      "item": "milk (½-¾ cup, enough for a thick but spoonable batter)",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "item": "vanilla (optional)",
+      "amount": 1,
+      "unit": "teaspoon"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Heat oven to 180°C (or 200°C for the first 5 minutes, then down to 180°C for a taller muffin top).",
+      "type": "prep"
+    },
+    {
+      "instruction": "Mix all the dry ingredients.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Whisk together the eggs, yoghurt and milk.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Fold wet into dry until just combined. The batter should be thick but spoonable — add a splash more milk if it seems too stiff. Don't let the batter sit; get it straight into the oven for the best rise.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Fill muffin cups about ¾ full.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Bake for 18-22 minutes.",
+      "type": "bake"
+    }
+  ]
+}

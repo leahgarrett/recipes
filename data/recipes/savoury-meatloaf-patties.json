@@ -1,0 +1,125 @@
+{
+  "slug": "savoury-meatloaf-patties",
+  "name": "Savoury Meatloaf Patties",
+  "servings": 8,
+  "prepTime": "30 minutes",
+  "cookTime": "15 minutes",
+  "category": "Dinner",
+  "description": "Vegetable-packed beef patties made with 500 g of mince, great hot for dinner or cold in work lunches — in a sandwich with cheese and mustard, crumbled over a salad, or with roasted vegetables. For extra fibre and to stretch the mince, increase the vegetables to 1 onion, 2 carrots and 1 zucchini.",
+  "origin": {
+    "type": "ai",
+    "by": "AI assistant",
+    "notes": "Generated with an AI assistant."
+  },
+  "ingredients": [
+    {
+      "item": "beef mince",
+      "amount": 500,
+      "unit": "grams"
+    },
+    {
+      "item": "small onion, finely diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "medium carrot, grated",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "celery stalk, finely diced (optional)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "small zucchini, grated and squeezed dry (optional but recommended)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "garlic, minced",
+      "amount": 2,
+      "unit": "cloves"
+    },
+    {
+      "item": "rolled oats",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "item": "egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "item": "Worcestershire sauce",
+      "amount": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "item": "Dijon mustard",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "smoked paprika",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "cumin",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "black pepper",
+      "amount": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "salt",
+      "amount": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "item": "chopped parsley (optional)",
+      "amount": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "item": "grated cheddar or parmesan (optional)",
+      "amount": 0.25,
+      "unit": "cup"
+    }
+  ],
+  "instructions": [
+    {
+      "instruction": "Sauté the onion, carrot, celery and garlic in a little oil until softened, about 8 minutes. Let cool.",
+      "type": "cook"
+    },
+    {
+      "instruction": "Mix everything together gently.",
+      "type": "mix"
+    },
+    {
+      "instruction": "Let the mixture rest for 10-15 minutes so the oats absorb some moisture.",
+      "type": "rest"
+    },
+    {
+      "instruction": "Form into 6 large or 8 medium patties.",
+      "type": "prep"
+    },
+    {
+      "instruction": "Cook over medium heat with a little oil for about 5-6 minutes per side, then reduce the heat, cover with a lid, and cook another 2-3 minutes if needed until cooked through.",
+      "type": "cook"
+    },
+    {
+      "instruction": "Optional: use the same frying pan to make a quick onion gravy — add a little butter and a teaspoon of flour, then whisk in beef or chicken stock. Spoon over the patties for dinner and keep leftovers plain for lunches.",
+      "type": "serve"
+    }
+  ],
+  "related": [
+    "veggie-packed-meatloaf"
+  ]
+}
