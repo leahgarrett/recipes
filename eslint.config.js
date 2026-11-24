@@ -26,4 +26,9 @@ export default tseslint.config(
       'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
     },
   },
+  {
+    // Build scripts run in Node, not the browser.
+    files: ['scripts/**/*.ts'],
+    languageOptions: { globals: globals.node },
+  },
 );
