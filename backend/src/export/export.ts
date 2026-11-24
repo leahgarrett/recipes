@@ -17,12 +17,13 @@ export async function exportToFile(outPath: string): Promise<number> {
 }
 
 async function main() {
-  const outPath =
-    process.env.EXPORT_PATH ??
-    fileURLToPath(new URL('../../../public/recipes.json', import.meta.url));
-  const count = await exportToFile(outPath);
+  // Paused: recipes now live in data/recipes/<slug>.json, and the database doesn't yet store
+  // origin, variations or related, so an export would lose them. See
+  // docs/superpowers/plans/2026-11-24-recipe-data-folder.md (Plan 4).
   await pool.end();
-  console.log(`Exported ${count} recipes to ${outPath}`);
+  throw new Error(
+    'npm run export is paused: edit data/recipes/<slug>.json instead (the backend will write there in a later change).',
+  );
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
