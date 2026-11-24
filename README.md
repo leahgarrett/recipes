@@ -49,6 +49,12 @@ An accessible recipe browsing application built with React, TypeScript, and Mant
 
 - **ESLint 9** with a flat config (`eslint.config.js`): `@eslint/js` recommended rules, **typescript-eslint**, **eslint-plugin-react-hooks** and **eslint-plugin-react-refresh**. Run `npm run lint`; any warning fails it. `backend/` is not linted by this config.
 
+### Recipe data build
+
+- **Zod 3** - Schema for one recipe file (`scripts/recipe-data/schema.ts`), the same major version the backend uses
+- **zod-to-json-schema** - Generates `data/recipe.schema.json` from that schema
+- **tsx** - Runs the TypeScript build script (`npm run data:build`) without a compile step
+
 ### Icons
 
 - **@tabler/icons-react** - Comprehensive icon set with React components
@@ -100,8 +106,10 @@ src/
 ├── App.tsx                     # Main application component
 ├── main.tsx                    # Application entry point
 └── index.css                   # Global styles with accessibility enhancements
-public/
-└── recipes.json                # Recipe data (all recipes in one file)
+data/
+├── recipes/                    # One JSON file per recipe (source of truth)
+└── recipe.schema.json          # Generated JSON Schema for one recipe file
+scripts/recipe-data/            # Schema + build step that generates public/recipes.json
 ```
 
 ## Getting Started
@@ -185,55 +193,36 @@ npm run preview
 
 ## Recipe Data Format
 
-Recipes are stored in `public/recipes.json` with the following structure:
+Each recipe is its own file in `data/recipes/`, named after its slug: `data/recipes/fluffy-pancakes.json`.
+`npm run dev` and `npm run build` combine them into `public/recipes.json` (generated — don't edit it).
 
 ```json
 {
-  "recipes": [
-    {
-      "id": "1",
-      "name": "Recipe Name",
-      "slug": "recipe-name",
-      "servings": 4,
-      "prepTime": "10 minutes",
-      "cookTime": "20 minutes",
-      "category": "Breakfast",
-      "description": "Recipe description",
-      "photos": [
-        {
-          "url": "https://example.com/photo.jpg",
-          "alt": "Description of the photo for screen readers",
-          "caption": "Optional caption text"
-        }
-      ],
-      "ingredients": [
-        {
-          "item": "flour",
-          "amount": 2,
-          "unit": "cups"
-        }
-      ],
-      "instructions": [
-        {
-          "instruction": "Mix the dry ingredients together",
-          "type": "prep",
-          "photos": [
-            {
-              "url": "https://example.com/step-photo.jpg",
-              "alt": "Mixed dry ingredients in a bowl",
-              "caption": "Ensure even distribution"
-            }
-          ]
-        },
-        {
-          "instruction": "Cook on medium heat for 10 minutes",
-          "type": "cook"
-        }
-      ]
-    }
-  ]
+  "slug": "fluffy-pancakes",
+  "name": "Fluffy Pancakes",
+  "servings": 4,
+  "prepTime": "10 minutes",
+  "cookTime": "30 minutes",
+  "category": "Breakfast",
+  "description": "Weekend pancakes",
+  "origin": { "type": "family", "by": "Nana", "notes": "Card in the biscuit tin" },
+  "ingredients": [
+    { "item": "self raising flour", "amount": 2, "unit": "cups" },
+    { "item": "cinnamon", "amount": 1, "unit": "tsp", "optional": true, "note": "or mixed spice" }
+  ],
+  "instructions": [{ "instruction": "Mix the dry ingredients", "type": "mix" }],
+  "variations": [{ "name": "Banana", "notes": "Fold in 1 mashed banana." }],
+  "related": ["banana-bread"]
 }
 ```
+
+- **origin** (required): `type` is `family`, `friend`, `own`, `book`, `website` or `ai`; `by` is who or what supplied it; `notes` and `url` are optional.
+- **variations** (optional): small changes to this recipe.
+- **related** (optional): slugs of similar recipes. One side is enough — the build adds the link back.
+- Unknown fields are rejected, so typos fail the build rather than vanish.
+
+**Adding a recipe:** create `data/recipes/<slug>.json`, then run `npm run data:check`. It lists every problem with the file name.
+**Using an AI:** give it `data/recipe.schema.json` (generated) and ask for one recipe file that matches it.
 
 ### Photo Structure
 
@@ -258,9 +247,10 @@ Instructions are structured with types for better organization and searchability
 Each recipe's `slug` is the name used in its link: `https://leahgarrett.github.io/recipes/#/fluffy-pancakes`.
 
 - **Format:** lowercase letters and numbers separated by single hyphens.
-- **Unique:** two recipes can't share a slug. A test (`src/data/recipes.data.test.ts`) fails the build if they do.
+- **Unique:** two recipes can't share a slug. The build (`npm run data:check`) fails if they do — the filename must equal the slug.
+- **Reserved:** `from` is used for site pages and can't be a slug.
 - **Stable:** renaming a recipe does **not** change its slug, so links already shared keep working. Change a slug only on purpose, knowing old links will show "Recipe not found".
-- **Generated for you:** the admin backend creates the slug from the name when a recipe is added (adding `-2`, `-3` if it's taken). If you edit `recipes.json` by hand, add one yourself.
+- **Generated for you:** the admin backend creates the slug from the name when a recipe is added (adding `-2`, `-3` if it's taken). If you add a file to `data/recipes/` by hand, add one yourself.
 - **Why `#/`:** GitHub Pages returns a 404 for paths it has no file for, so `/recipes/fluffy-pancakes` would break on refresh. Hash links always work.
 
 ## Ingredient Scaling
