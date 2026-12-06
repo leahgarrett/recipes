@@ -1,4 +1,4 @@
-import { readdir, readFile, writeFile, rename } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { zodToJsonSchema } from 'zod-to-json-schema';
@@ -89,6 +89,7 @@ export function recipeJsonSchema(): object {
 
 async function writeJsonAtomic(path: string, data: unknown): Promise<void> {
   const tmp = `${path}.tmp`;
+  await mkdir(dirname(path), { recursive: true });
   await writeFile(tmp, `${JSON.stringify(data, null, 2)}\n`, 'utf-8');
   await rename(tmp, path);
 }
